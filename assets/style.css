@@ -632,3 +632,18 @@ footer > strong { display: block; margin-bottom: 8px; color: #fff; font-size: 17
   .reveal { opacity: 1; transform: none; transition: none; }
   .submit { transition: none; }
 }
+
+/* 공고 본문(.ad): 잡코리아 공고와 같은 내용 */
+.ad { word-break: keep-all; overflow: hidden; background: #fff; }
+.ad h1, .ad h2, .ad h3 { margin: 0; }
+.ad .hero-apply { margin: 0 -24px; text-align: left; }
+@media (max-width: 620px) {
+  .ad .ad-facts > div:nth-child(odd) { padding: 0 4px !important; }
+  .ad .ad-facts > div > div:last-child { font-size: 16px !important; }
+  .ad .ad-steps > div { padding: 14px 6px !important; }
+  .ad .ad-steps > div:nth-child(even) { padding: 0 2px !important; }
+  .ad h1 { font-size: 34px !important; }
+  .ad strong[style*="44px"] { font-size: 36px !important; }
+  .ad .ad-row { align-items: stretch !important; }
+  .ad .ad-row > div { display: flex; align-items: center; justify-content: center; }
+}
